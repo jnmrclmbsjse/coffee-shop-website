@@ -43,7 +43,7 @@ export default function Home() {
           </span>
         </div>
       </div>
-      <div className={`w-40 h-40 md:w-36 md:h-36 absolute bottom-4`}>
+      <div className={`w-30 h-30 md:w-36 md:h-36 absolute bottom-4`}>
         <Image
             src="/UCM Logo Final.png"
             alt="UCM Logo"
