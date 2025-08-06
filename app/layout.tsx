@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "UCM Coffee Studio",
-  description: "24 hours coffee shop",
+  description: "UCM Coffee Studio is now open and brewing in Balanga and Orani, Bataan! Your favorite alfresco tambayan for coffee, chill, and good vibes. Website coming soon — stay tuned!",
 };
 
 export default function RootLayout({
