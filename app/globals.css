@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: PlayfairDisplay;
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+  src: url("/fonts/PlayfairDisplay-Black.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: Rubik;
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+  src: url("/fonts/Rubik-Medium.ttf") format("truetype");
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -10,6 +26,8 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-playfair-display: PlayfairDisplay, sans-serif;
+  --font-rubik: Rubik, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +41,8 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+#page {
+  background-image: url("/Website Landing Page.png");
 }

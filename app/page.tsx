@@ -2,102 +2,55 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div id="page" className={`overflow-hidden w-screen h-screen bg-cover bg-center flex items-center justify-center p-4`}>
+      <div className={`absolute top-4 left-4 flex`}>
+        <a href={`https://www.facebook.com/UCMcoffeeStudio`}>
+          <Image
+            src="/facebook_icon.png"
+            alt="Facebook"
+            width={60}
+            height={60}
+          />
+        </a>
+        <a href={`https://www.instagram.com/ucmcoffeestudioofficial/`}>
+          <Image
+              src="/instagram_icon.png"
+              alt="Instagram"
+              width={60}
+              height={60}
+          />
+        </a>
+      </div>
+      <div className={`flex flex-col gap-12 w-96 xl:w-md lg:w-sm md:w-sm`}>
+        <div className={`flex flex-col gap-4`}>
+          <div className={`text-5xl lg:text-4xl xl:text-6xl flex gap-4 font-playfair-display`}>
+            <span className={`text-emerald-700`}>Now</span> <span className={`text-red-800`}>brewing.</span>
+          </div>
+          <div className={`text-5xl lg:text-4xl xl:text-6xl flex gap-4 font-playfair-display`}>
+            <span className={`text-emerald-700`}>Website still</span>
+          </div>
+          <div className={`text-5xl lg:text-4xl xl:text-6xl flex gap-4 font-playfair-display`}>
+            <span className={`text-red-800`}>sleeping.</span>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+
+        <div className={`text-sm font-rubik flex flex-col gap-4`}>
+          <span className={`text-neutral-800`}>
+            We’re already serving smiles, sips, and seriously good brews here at UCM Coffee Studio.
+          </span>
+          <span className={`text-neutral-800`}>
+            Our website’s still in the grinder. We’re brewing something fresh and flavorful just for you – like a perfect espresso shot, it takes time and love.
+          </span>
+        </div>
+      </div>
+      <div className={`w-40 h-40 md:w-36 md:h-36 absolute bottom-4`}>
+        <Image
+            src="/UCM Logo Final.png"
+            alt="UCM Logo"
+            fill
+            className="w-full h-full object-cover"
+        />
+      </div>
     </div>
   );
 }
